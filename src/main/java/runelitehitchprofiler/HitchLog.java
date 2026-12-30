@@ -111,6 +111,7 @@ final class HitchLog
 
     private void refreshReport()
     {
+        if (!file.exists()) return;
         try
         {
             StringBuilder html = new StringBuilder(HTML_HEADER);
