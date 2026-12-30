@@ -58,7 +58,7 @@ Files are stored in RuneLite's plugin data directory:
 - `sailing-hitches.jsonl` — append-only session events.
 - `sailing-hitches.html` — readable report generated from those events.
 
-The folder is `~/.runelite/plugin-data/sailing-load-profiler/` (on Windows, `%USERPROFILE%\.runelite\plugin-data\sailing-load-profiler\`). These legacy names are retained so your existing settings and recordings remain available after the project was renamed.
+The folder is `~/.runelite/plugin-data/runelite-hitch-profiler/` (on Windows, `%USERPROFILE%\.runelite\plugin-data\runelite-hitch-profiler\`). If you used the plugin before it was renamed, RuneLite moves your old `sailing-load-profiler` folder there, and the file names stay the same so your recordings remain available.
 
 ## Roadmap
 
