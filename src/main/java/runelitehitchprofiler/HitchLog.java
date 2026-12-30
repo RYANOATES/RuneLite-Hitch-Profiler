@@ -225,7 +225,7 @@ final class HitchLog
         try (InputStream in = HitchLog.class.getResourceAsStream("/runelitehitchprofiler/report-header.html"))
         {
             if (in == null) throw new IOException("Report template is missing");
-            return new String(in.readAllBytes(), StandardCharsets.UTF_8);
+            return new String(in.readAllBytes(), StandardCharsets.UTF_8).replace("\r\n", "\n");
         }
         catch (IOException ex) { throw new IllegalStateException("Cannot load report template", ex); }
     }

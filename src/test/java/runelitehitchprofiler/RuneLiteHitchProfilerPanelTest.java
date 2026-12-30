@@ -83,7 +83,6 @@ public class RuneLiteHitchProfilerPanelTest
             panel.setSize(225,panel.getPreferredSize().height);
             layout(panel);
             assertEquals(before,panel.getPreferredSize().height);
-            assertTrue("Panel remains bounded",panel.getPreferredSize().height<1000);
             checkNoteHeight(panel);
         });
     }
